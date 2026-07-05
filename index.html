@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title></title>
+    <meta
+      name="description"
+      content=""
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,750&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shade" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <a class="brand" id="brand-link" href="#top" aria-label="">
+        <span class="brand-mark" id="brand-mark"></span>
+        <span>
+          <strong id="brand-title"></strong>
+          <small id="brand-subtitle"></small>
+        </span>
+      </a>
+      <nav class="top-nav" id="top-nav" aria-label=""></nav>
+    </header>
+
+    <main>
+      <section class="hero section-panel" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-eyebrow"></p>
+          <h1 id="hero-title"></h1>
+          <p id="hero-text"></p>
+          <div class="hero-actions">
+            <a class="button primary" id="hero-primary" href="#journey"></a>
+            <a class="button secondary" id="hero-secondary" href="#karte"></a>
+          </div>
+        </div>
+        <aside class="hero-card" id="hero-card" aria-label="">
+          <span class="card-label" id="hero-card-label"></span>
+          <h2 id="hero-focus-title"></h2>
+          <p id="hero-focus-text"></p>
+          <div class="mini-stats" id="hero-stats"></div>
+        </aside>
+      </section>
+
+      <section class="section-panel journey-section" id="journey" aria-labelledby="journey-title">
+        <div class="section-head route-intro">
+          <div class="route-copy">
+            <p class="eyebrow" id="journey-eyebrow"></p>
+            <h2 id="journey-title"></h2>
+            <p id="journey-text"></p>
+          </div>
+          <img
+            class="route-graphic"
+            id="route-graphic"
+            src=""
+            alt=""
+          />
+        </div>
+
+        <div class="journey-layout">
+          <div class="station-map" id="station-map" aria-label=""></div>
+
+          <article class="info-card" aria-live="polite">
+            <div class="progress-wrap">
+              <span id="progress-label"></span>
+              <div class="progress-bar"><span id="progress-fill"></span></div>
+            </div>
+            <div class="journey-pass" aria-live="polite">
+              <span id="journey-pass-label"></span>
+              <strong id="bean-score"></strong>
+            </div>
+            <p class="eyebrow" id="station-kicker"></p>
+            <h3 id="station-title"></h3>
+            <p id="station-text"></p>
+            <ul class="fact-list" id="station-facts"></ul>
+            <div class="card-actions">
+              <button class="button primary" id="next-station" type="button"></button>
+              <button class="button ghost" id="open-detail" type="button"></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-panel map-section" id="karte" aria-labelledby="map-title">
+        <div class="section-head">
+          <p class="eyebrow" id="map-eyebrow"></p>
+          <h2 id="map-title"></h2>
+          <p id="map-text"></p>
+        </div>
+
+        <div class="map-grid">
+          <div class="map-frame">
+            <iframe
+              id="google-map"
+              title=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src=""
+            ></iframe>
+          </div>
+          <aside class="region-panel">
+            <p class="eyebrow" id="region-select-label"></p>
+            <div class="region-buttons" id="region-buttons"></div>
+            <div class="region-copy">
+              <h3 id="region-title"></h3>
+              <p id="region-text"></p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-panel fairtrade-section" id="fairtrade" aria-labelledby="fairtrade-title">
+        <div class="section-head">
+          <p class="eyebrow" id="fairtrade-eyebrow"></p>
+          <h2 id="fairtrade-title"></h2>
+          <p id="fairtrade-text"></p>
+        </div>
+
+        <div class="fairtrade-grid">
+          <div class="seal-card">
+            <div class="seal" aria-hidden="true">
+              <span id="seal-word-top"></span>
+              <strong id="seal-word-bottom"></strong>
+            </div>
+            <p id="seal-text"></p>
+          </div>
+          <div class="tabs">
+            <div class="tab-list" id="tab-list" role="tablist" aria-label=""></div>
+            <article class="tab-panel" id="tab-panel" role="tabpanel">
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-panel quiz-section" aria-labelledby="quiz-title">
+        <div class="section-head">
+          <p class="eyebrow" id="quiz-eyebrow"></p>
+          <h2 id="quiz-title"></h2>
+        </div>
+        <div class="quiz-card">
+          <p class="quiz-question" id="quiz-question"></p>
+          <div class="quiz-options" id="quiz-options"></div>
+          <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section class="section-panel decision-section" id="entscheidung" aria-labelledby="decision-title">
+        <div class="section-head">
+          <p class="eyebrow" id="decision-eyebrow"></p>
+          <h2 id="decision-title"></h2>
+          <p id="decision-text"></p>
+        </div>
+        <div class="decision-grid">
+          <div class="decision-options" id="decision-options"></div>
+          <article class="decision-result" aria-live="polite">
+            <p class="eyebrow" id="decision-result-eyebrow"></p>
+            <h3 id="decision-result-title"></h3>
+            <p id="decision-result-text"></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-panel reflection-section" id="reflexion" aria-labelledby="reflection-title">
+        <div class="section-head">
+          <p class="eyebrow" id="reflection-eyebrow"></p>
+          <h2 id="reflection-title"></h2>
+        </div>
+        <div class="reflection-grid" id="reflection-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer" aria-labelledby="footer-title">
+      <div class="footer-brand">
+        <span class="brand-mark" id="footer-brand-mark"></span>
+        <div>
+          <p class="eyebrow" id="footer-eyebrow"></p>
+          <h2 id="footer-title"></h2>
+          <p id="footer-text"></p>
+        </div>
+      </div>
+      <div class="footer-links" id="footer-links" aria-label=""></div>
+      <div class="footer-meta" id="footer-meta"></div>
+    </footer>
+
+    <dialog class="detail-dialog" id="detail-dialog">
+      <button class="dialog-close" id="close-detail" type="button" aria-label=""></button>
+      <p class="eyebrow" id="dialog-kicker"></p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-text"></p>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>

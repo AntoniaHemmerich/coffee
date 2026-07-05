@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "projectName": "Kaffee Journey",
+    "subtitle": "vom Ursprung bis zur Tasse",
+    "pageTitle": "Kaffee Journey | Fair Trade erleben",
+    "description": "Interaktiver Prototyp: Der Weg der Kaffeebohne vom Anbau bis zur Tasse mit Fair-Trade-Fokus.",
+    "technologies": ["HTML", "CSS", "JavaScript", "JSON", "Google Maps Embed"],
+    "focus": ["Storytelling", "Nutzerführung", "Interaktion", "Feedback", "Fair Trade"]
+  },
+  "ui": {
+    "brandLetter": "K",
+    "focusLabel": "Fokus",
+    "journeyPassLabel": "Gesammelte Bohnen",
+    "nextStationLabel": "Nächste Station",
+    "detailButtonLabel": "Details anzeigen",
+    "regionSelectLabel": "Region wählen",
+    "decisionResultEyebrow": "Auswertung",
+    "decisionDefaultTitle": "Wähle eine Option",
+    "decisionDefaultText": "Hier erscheint, welche Wirkung deine Auswahl auf Transparenz und Lieferkettenverständnis hat.",
+    "dialogCloseLabel": "Dialog schließen",
+    "dialogCloseIcon": "×",
+    "dialogFallbackKicker": "Station",
+    "dialogFallbackTitle": "Titel",
+    "toastStationSelected": "{station} ausgewählt.",
+    "toastRegionOpened": "{region} auf der Karte geöffnet.",
+    "loadError": "Die JSON-Datenbank konnte nicht geladen werden. Lokal bitte über einen kleinen Server öffnen.",
+    "progressTemplate": "Station {current} von {total}",
+    "scoreTemplate": "{visited} / {total}",
+    "factSeparator": " ",
+    "keyboard": {
+      "next": "ArrowRight",
+      "previous": "ArrowLeft"
+    },
+    "accessibility": {
+      "brandHome": "Zurück zum Start",
+      "topNavigation": "Hauptnavigation",
+      "projectFocus": "Projektfokus",
+      "stationMap": "Klickbare Stationen der Lieferkette",
+      "fairtradeTopics": "Fair-Trade-Themen",
+      "footerNavigation": "Footer Navigation"
+    }
+  },
+  "navigation": [
+    { "label": "Journey", "href": "#journey" },
+    { "label": "Karte", "href": "#karte" },
+    { "label": "Fair Trade", "href": "#fairtrade" },
+    { "label": "Reflexion", "href": "#reflexion" }
+  ],
+  "assets": {
+    "routeGraphic": {
+      "src": "assets/kaffee-journey-route-modern-transparent-cropped.png",
+      "alt": "Gestrichelte Route der Kaffeebohne vom Anbau bis zur Tasse"
+    }
+  },
+  "map": {
+    "title": "Google Maps Karte mit Kaffee-Anbauregion",
+    "loading": "lazy",
+    "referrerPolicy": "no-referrer-when-downgrade",
+    "providerUrl": "https://www.google.com/maps?q={coords}&z={zoom}&output=embed"
+  },
+  "hero": {
+    "eyebrow": "Interaktive Medien · Prototyp",
+    "title": "Verfolge den Weg der Kaffeebohne.",
+    "text": "Vom Anbau in der Hochlandregion über Kooperativen, Export und Röstung bis zur Tasse: Diese Website macht Lieferketten sichtbar und zeigt, warum Fair Trade mehr ist als ein Siegel auf der Packung.",
+    "primaryAction": "Journey starten",
+    "secondaryAction": "Anbauregion ansehen",
+    "focusTitle": "Storytelling statt Faktenliste",
+    "focusText": "Nutzerinnen und Nutzer klicken sich durch Stationen, erhalten direkt Feedback und können die geografische Herkunft einordnen.",
+    "stats": [
+      { "value": "6", "label": "Stationen" },
+      { "value": "3", "label": "Regionen" },
+      { "value": "1", "label": "klare Story" }
+    ]
+  },
+  "journeyIntro": {
+    "eyebrow": "01 · Lieferkette",
+    "title": "Klick dich durch die Kaffee-Journey",
+    "text": "Jede Station zeigt einen anderen Blick auf Herkunft, Verarbeitung und Verantwortung. Die aktive Station steuert Infofeld, Fortschritt, Karte und gesammelte Bohnen."
+  },
+  "mapSection": {
+    "eyebrow": "02 · Kartenansicht",
+    "title": "Anbauregionen auf Google Maps",
+    "text": "Die Karte ist als Google-Maps-Embed eingebunden. Dadurch lädt sie ohne Leaflet-Setup und ohne API-Key direkt im Browser."
+  },
+  "stations": [
+    {
+      "id": "anbau",
+      "number": "01",
+      "name": "Anbau",
+      "short": "Kaffeepflanze & Klima",
+      "kicker": "Ursprung",
+      "title": "Anbau in der Hochlandregion",
+      "text": "Kaffee wächst besonders gut in tropischen Hochlandregionen. Klima, Boden, Schattenpflanzen und Wasserzugang beeinflussen später Geschmack und Ertrag.",
+      "facts": [
+        "Die Pflanze braucht konstante Temperaturen und ausreichend Feuchtigkeit.",
+        "Schon der Anbau entscheidet über Qualität, Ernteaufwand und Risiko.",
+        "Fair-Trade-Programme setzen hier bei Arbeitsbedingungen und Planungssicherheit an."
+      ],
+      "region": "Ghana"
+    },
+    {
+      "id": "ernte",
+      "number": "02",
+      "name": "Ernte",
+      "short": "Handarbeit & Qualität",
+      "kicker": "Handarbeit",
+      "title": "Ernte und erste Auswahl",
+      "text": "Viele Kaffeekirschen werden von Hand gepflückt. Reifegrad und Sorgfalt entscheiden, welche Bohnen später weiterverarbeitet werden.",
+      "facts": [
+        "Selektive Ernte kann die Qualität steigern, ist aber arbeitsintensiv.",
+        "Falsche Lagerung oder zu späte Verarbeitung kann die Ernte entwerten.",
+        "Faire Bezahlung wird besonders dort relevant, wo viel Handarbeit nötig ist."
+      ],
+      "region": "Colombia"
+    },
+    {
+      "id": "kooperative",
+      "number": "03",
+      "name": "Kooperative",
+      "short": "Zusammenhalt & Prüfung",
+      "kicker": "Gemeinschaft",
+      "title": "Kooperative und Qualitätskontrolle",
+      "text": "Kooperativen bündeln Ernten, Wissen und Verhandlungsmacht. Sie können Schulungen organisieren und gemeinsame Investitionen ermöglichen.",
+      "facts": [
+        "Gemeinsame Strukturen stärken kleinere Produzentinnen und Produzenten.",
+        "Qualitätsprüfung hilft, bessere Preise zu erzielen.",
+        "Die Fair-Trade-Prämie kann in lokale Projekte fließen."
+      ],
+      "region": "Ethiopia"
+    },
+    {
+      "id": "export",
+      "number": "04",
+      "name": "Export",
+      "short": "Transport & Handel",
+      "kicker": "Handel",
+      "title": "Export und Transport",
+      "text": "Nach Trocknung und Verpackung wird Kaffee transportiert, gehandelt und weiterverkauft. Hier entstehen viele Zwischenschritte, die für Konsumierende oft unsichtbar bleiben.",
+      "facts": [
+        "Transparenz hilft, Preis- und Machtverhältnisse besser zu verstehen.",
+        "Rückverfolgbarkeit macht die Lieferkette greifbarer.",
+        "Fair Trade will nicht nur den Endpreis betrachten, sondern die Bedingungen entlang der Kette."
+      ],
+      "region": "Colombia"
+    },
+    {
+      "id": "roestung",
+      "number": "05",
+      "name": "Röstung",
+      "short": "Aroma & Verarbeitung",
+      "kicker": "Aroma",
+      "title": "Röstung und Weiterverarbeitung",
+      "text": "In der Röstung entstehen viele Aromen, die wir mit Kaffee verbinden. Temperatur, Dauer und Röstprofil prägen das fertige Produkt.",
+      "facts": [
+        "Die Röstung veredelt die Bohne, verschiebt aber auch den wirtschaftlichen Wert.",
+        "Je mehr Verarbeitungsschritte später stattfinden, desto wichtiger ist Transparenz.",
+        "Storytelling kann zeigen, dass Kaffee nicht erst im Café beginnt."
+      ],
+      "region": "Ethiopia"
+    },
+    {
+      "id": "tasse",
+      "number": "06",
+      "name": "Tasse",
+      "short": "Konsum & Wirkung",
+      "kicker": "Konsum",
+      "title": "Die Tasse als Entscheidungspunkt",
+      "text": "Am Ende steht eine alltägliche Konsumentscheidung. Der Prototyp zeigt, welche Wege, Menschen und Bedingungen hinter einer Tasse Kaffee stehen können.",
+      "facts": [
+        "Bewusster Konsum beginnt mit Verständnis für Herkunft.",
+        "Ein Siegel ist ein Hinweis, ersetzt aber keine kritische Nachfrage.",
+        "Die Journey endet nicht bei der Tasse, sondern bei der nächsten Entscheidung."
+      ],
+      "region": "Ghana"
+    }
+  ],
+  "regions": [
+    {
+      "name": "Ghana",
+      "label": "Ghana · Westafrika",
+      "coords": "5.6037,-0.1870",
+      "zoom": 5,
+      "text": "Beispiel für eine westafrikanische Ursprungsperspektive: Kooperativen, kleinbäuerliche Strukturen und faire Handelsbedingungen lassen sich hier gut erklären."
+    },
+    {
+      "name": "Colombia",
+      "label": "Kolumbien · Andenregion",
+      "coords": "4.5709,-74.2973",
+      "zoom": 5,
+      "text": "Kolumbien eignet sich im Prototyp als anschauliche Hochlandregion. Höhenlage, Klima und selektive Ernte werden für die Qualität besonders relevant."
+    },
+    {
+      "name": "Ethiopia",
+      "label": "Äthiopien · Ursprungskontext",
+      "coords": "9.1450,40.4897",
+      "zoom": 5,
+      "text": "Äthiopien steht für historische und kulturelle Kaffee-Bezüge. Im Projekt hilft die Region, Ursprung, Verarbeitung und Wert der Bohne zu thematisieren."
+    }
+  ],
+  "fairtrade": {
+    "eyebrow": "03 · Fair Trade",
+    "title": "Was bedeutet das Siegel?",
+    "text": "Die Tabs erklären zentrale Prinzipien und zeigen zugleich Grenzen: Fair Trade ist ein wichtiger Ansatz, aber kein magischer Alleslöser.",
+    "sealText": "Im Prototyp ist das Siegel bewusst vereinfacht dargestellt. Es dient als Einstieg, um Mindestpreis, Prämie und Standards verständlich zu erklären.",
+    "sealWords": ["Fair", "Trade"],
+    "tabs": [
+      {
+        "id": "price",
+        "label": "Mindestpreis",
+        "title": "Mindestpreis als Sicherheitsnetz",
+        "text": "Wenn Weltmarktpreise stark schwanken, kann ein Mindestpreis Produzentinnen und Produzenten mehr Planungssicherheit geben."
+      },
+      {
+        "id": "premium",
+        "label": "Prämie",
+        "title": "Prämie für Gemeinschaftsprojekte",
+        "text": "Neben dem Verkaufspreis kann eine zusätzliche Prämie in Schulungen, Infrastruktur oder lokale Projekte investiert werden."
+      },
+      {
+        "id": "standards",
+        "label": "Standards",
+        "title": "Standards für Arbeit und Umwelt",
+        "text": "Fair-Trade-Standards betreffen unter anderem Arbeitsbedingungen, Organisationsstrukturen und nachhaltigere Produktionsweisen."
+      },
+      {
+        "id": "limits",
+        "label": "Grenzen",
+        "title": "Grenzen ehrlich benennen",
+        "text": "Ein Siegel löst nicht alle Probleme globaler Lieferketten. Es schafft Orientierung, muss aber kritisch und transparent eingeordnet werden."
+      }
+    ]
+  },
+  "quiz": {
+    "eyebrow": "04 · Feedback",
+    "title": "Mini-Check: Was hast du mitgenommen?",
+    "question": "Warum ist eine Kooperative in der Kaffee-Lieferkette wichtig?",
+    "success": "Richtig. Genau dort entsteht mehr gemeinsame Stärke in der Lieferkette.",
+    "error": "Fast, aber nicht ganz. Die Kooperative stärkt vor allem Organisation, Qualität und Verhandlungsmacht.",
+    "options": [
+      { "text": "Sie ersetzt die Röstung komplett.", "correct": false },
+      { "text": "Sie bündelt Interessen, Qualität und Verhandlungsmacht.", "correct": true },
+      { "text": "Sie macht Kaffee automatisch günstiger.", "correct": false }
+    ]
+  },
+  "decision": {
+    "eyebrow": "05 · Entscheidung",
+    "title": "Was verändert deine Wahl?",
+    "text": "Wähle eine Konsumentscheidung und sieh, welche Perspektive dadurch stärker sichtbar wird.",
+    "options": [
+      {
+        "label": "Nur nach Preis kaufen",
+        "resultTitle": "Preis allein zeigt wenig",
+        "resultText": "Der niedrigste Preis macht die Bedingungen entlang der Lieferkette oft unsichtbar. Für den Prototyp ist das ein guter Kontrastpunkt: Konsum wirkt bequem, aber nicht automatisch transparent."
+      },
+      {
+        "label": "Auf Herkunft achten",
+        "resultTitle": "Herkunft schafft Orientierung",
+        "resultText": "Wenn Herkunft und Anbauregion sichtbar werden, entsteht mehr Verständnis für Klima, Arbeitsschritte und regionale Unterschiede."
+      },
+      {
+        "label": "Fair-Trade-Siegel einordnen",
+        "resultTitle": "Siegel als Einstieg",
+        "resultText": "Das Siegel kann Mindestpreis, Prämie und Standards sichtbar machen. Gleichzeitig bleibt wichtig: Ein Siegel erklärt nicht die komplette Lieferkette."
+      }
+    ]
+  },
+  "reflection": {
+    "eyebrow": "06 · Reflexion",
+    "title": "Warum diese Medienwahl?",
+    "items": [
+      {
+        "title": "Nutzerführung",
+        "text": "Die Website arbeitet mit klaren Stationen, Fortschritt und einem nächsten Handlungsschritt. So entsteht Orientierung statt Überforderung."
+      },
+      {
+        "title": "Feedback",
+        "text": "Klicks verändern Inhalt, aktive Station, Kartenfokus und Fortschrittsanzeige. Dadurch bleibt sichtbar, dass die Interaktion eine Wirkung hat."
+      },
+      {
+        "title": "Kritische Sicht",
+        "text": "Lieferketten sind komplexer als sechs Stationen. Der Prototyp vereinfacht bewusst, macht diese Vereinfachung aber transparent."
+      }
+    ]
+  },
+  "footer": {
+    "eyebrow": "Interaktive Medien",
+    "title": "Kaffee Journey",
+    "text": "Ein interaktiver Prototyp zur Kaffee-Lieferkette mit Fokus auf Transparenz, Fair Trade und bewusste Konsumentscheidungen.",
+    "links": [
+      { "label": "Start", "href": "#top" },
+      { "label": "Journey", "href": "#journey" },
+      { "label": "Karte", "href": "#karte" },
+      { "label": "Fair Trade", "href": "#fairtrade" }
+    ],
+    "meta": ["HTML · CSS · JavaScript · JSON", "Storytelling · Nutzerführung · Feedback"]
+  }
+}
